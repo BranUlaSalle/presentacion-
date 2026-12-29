@@ -1242,6 +1242,40 @@ dialog::backdrop {
 }
 
 /* Acabados visuales */
+:root {
+  --paper:#f7f5ee;
+  --ink:#172521;
+  --muted:#586660;
+  --line:#dedfd6;
+  --violet:#b87924;
+  --deep:#102b27;
+}
+
+.brand-mark {
+  background:#174b3e;
+  border-radius:50% 50% 50% 12px;
+  letter-spacing:-.08em;
+  font-size:14px;
+}
+
+.brand-period,h1 span { color:#b87924 }
+.button { background:#174b3e }
+.button:hover { background:#103b31 }
+.button-light:hover { background:#eee8d9; border-color:#c9b38b }
+.hero { background:radial-gradient(ellipse at 73% 45%,#e8dfc880 0,transparent 55%) }
+.hero-art {
+  background:radial-gradient(ellipse at 60% 78%,#b87924 0,transparent 54%),radial-gradient(ellipse at 90% 20%,#276c58 0,transparent 54%),#102b27;
+}
+.catalog {
+  background:radial-gradient(ellipse at 85% 0%,#25594b 0,transparent 44%),var(--deep);
+  color:#f4f1e8;
+}
+.filter[aria-pressed="true"] { background:#e5c990; border-color:#e5c990; color:#23352e }
+.service-icon { background:#e9eadc; color:#174b3e }
+.step { border-color:#d6b977 }
+.contact { background:#e9eadf; border-color:#d9ddce }
+.form input:focus,.form select:focus,.form textarea:focus { border-color:#438b69; box-shadow:0 0 0 3px #438b6928 }
+
 ::selection {
   background: #d9c9ff;
   color: #2d175d;
